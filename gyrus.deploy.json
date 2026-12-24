@@ -1,0 +1,7 @@
+{
+  "database": {
+    "engine": "postgres",
+    "connection_env_var": "DATABASE_URL",
+    "migration_command": "node migrate.js"
+  }
+}
